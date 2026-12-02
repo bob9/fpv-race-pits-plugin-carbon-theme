@@ -19,7 +19,7 @@ None. A theme runs no code: it can't reach the internet, your files or your race
 
 One file, [`skins/carbon.json`](skins/carbon.json): the design tokens (colours for dark and light mode, fonts,
 corners, density, shadows, motion, panels, background) and one override for the stream. See
-[the theme guide](../../docs/guides/theme.md).
+[the theme guide](https://github.com/bob9/fpv-race-pits-plugins/blob/main/docs/guides/theme.md).
 
 ## Changes
 
